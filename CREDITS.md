@@ -15,5 +15,5 @@ Photos below are from Unsplash (Unsplash License, https://unsplash.com/license) 
 | Gingerbread cookie | Pexels photo picked by you (images/gingerbread-cookie.jpg) | Pexels |
 | Ice skater 2 | https://unsplash.com/photos/man-in-black-jacket-ice-skating-_ua-cQ1UeS8 | @marcospradobr |
 
-The four snowflake pictures and the two gingerbread pictures were drawn for this site (original artwork).
+The four snowflake pictures were drawn for this site (original artwork).
 The snowman photos are your own. The mittens photo was uploaded by you; check where it came from before sharing the site publicly.

@@ -119,19 +119,6 @@ const SETTINGS = {
       image: "images/gingerbread-cookie.jpg",
       faces: [{ x: 236, y: 248, rx: 70, ry: 68, camera: "center", tint: "rgba(200,130,60,0.15)" }],
     },
-    {
-      name: "Gingerbread",
-      image: "images/gingerbread.jpg",
-      faces: [{ x: 500, y: 390, rx: 112, ry: 125, camera: "center", tint: "rgba(184,108,52,0.12)" }],
-    },
-    {
-      name: "Gingerbread pair (2 people)",
-      image: "images/gingerbread-pair.jpg",
-      faces: [
-        { x: 440, y: 381, rx: 102, ry: 114, camera: "left", tint: "rgba(184,108,52,0.12)" },
-        { x: 1060, y: 381, rx: 102, ry: 114, camera: "right", tint: "rgba(184,108,52,0.12)" },
-      ],
-    },
     { name: "Star snowflake", image: "images/snowflake-stellar.jpg", faces: [{ x: 600, y: 600, rx: 135, ry: 160, camera: "center", tint: "rgba(200,230,255,0.15)" }] },
     { name: "Plate snowflake", image: "images/snowflake-sectored.jpg", faces: [{ x: 600, y: 600, rx: 135, ry: 160, camera: "center", tint: "rgba(200,230,255,0.15)" }] },
     { name: "Fern snowflake", image: "images/snowflake-fern.jpg", faces: [{ x: 600, y: 600, rx: 135, ry: 160, camera: "center", tint: "rgba(200,230,255,0.15)" }] },
