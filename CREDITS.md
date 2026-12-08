@@ -13,9 +13,9 @@ Photos below are from Unsplash (Unsplash License, https://unsplash.com/license) 
 | Ice skater | https://unsplash.com/photos/a-young-female-figure-skater-performs-on-ice-YFWqyOENE2o | @desiraygreen |
 | Gingerbread chef | Pexels photo picked by you (images/gingerbread-plush.jpg) | Pexels |
 | Gingerbread cookie | Pexels photo picked by you (images/gingerbread-cookie.jpg) | Pexels |
-| Top hat snowman | Pexels photo picked by you (images/snowman-tophat.jpg) | Pexels |
-| Bench snowman | Pexels photo picked by you (images/snowman-bench.jpg) | Pexels |
-| Pine-hair snowman | Pexels photo picked by you (images/snowman-pine.jpg) | Pexels |
+| Frosty with a top hat | Pexels photo picked by you (images/snowman-tophat.jpg) | Pexels |
+| Frosty on a bench | Pexels photo picked by you (images/snowman-bench.jpg) | Pexels |
+| Frosty with pine sprigs | Pexels photo picked by you (images/snowman-pine.jpg) | Pexels |
 | Ice skater 2 | https://unsplash.com/photos/man-in-black-jacket-ice-skating-_ua-cQ1UeS8 | @marcospradobr |
 
-The "Snow lady" and "Snowman" photos are your own. The mittens photo was uploaded by you; check where it came from before sharing the site publicly.
+The "Frosty with hair" and "Frosty with a Santa hat" photos are your own. The mittens photo was uploaded by you; check where it came from before sharing the site publicly.

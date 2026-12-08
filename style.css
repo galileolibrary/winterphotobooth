@@ -72,3 +72,22 @@ button:focus-visible, .button:focus-visible { outline: 3px solid #f6ad55; outlin
 }
 @keyframes pulse { 50% { transform: translateX(-50%) scale(1.06); } }
 @media (prefers-reduced-motion: reduce) { .tap-hint { animation: none; } }
+
+/* ---- landing page ---- */
+.landing {
+  position: relative; z-index: 1; min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 28px; padding: 24px; cursor: pointer;
+  background: radial-gradient(circle at 50% 30%, #2f6db5 0%, #143a6b 55%, #0b2346 100%);
+}
+.gift {
+  margin: 0; line-height: 1.05; font-weight: 900; letter-spacing: .5px;
+  font-family: "Cooper Black", "Bookman Old Style", Georgia, "Arial Black", serif;
+  font-size: clamp(3rem, 14.5vw, 7.5rem);
+}
+.gift .w { display: inline-block; -webkit-text-stroke: 2px #fff; paint-order: stroke fill;
+  text-shadow: 0 4px 0 rgba(0,0,0,.25), 0 0 24px rgba(255,255,255,.45); animation: bob 2.4s ease-in-out infinite; }
+.gift .r { color: #ff2d3d; } .gift .g { color: #20c35a; animation-delay: .3s; }
+.gift .y { color: #ffcc1a; animation-delay: .6s; } .gift .b { color: #ffffff; -webkit-text-stroke: 0; animation-delay: .9s; }
+@keyframes bob { 50% { transform: translateY(-6px) rotate(-1.5deg); } }
+@media (prefers-reduced-motion: reduce) { .gift .w { animation: none; } }
+.start { background: #ff2d3d; font-size: 1.6rem; padding: 16px 40px; box-shadow: 0 6px 0 #a3101c; }

@@ -42,31 +42,31 @@ const SETTINGS = {
   // ----------------------------------------------------------
   scenes: [
     {
-      name: "Snow lady",
+      name: "Frosty with hair",
       image: "images/snowman-1.jpg",
       faces: [
         { x: 352, y: 352, rx: 108, ry: 128, camera: "center", tint: "rgba(255,255,255,0.08)" },
       ],
     },
     {
-      name: "Snowman",
+      name: "Frosty with a Santa hat",
       image: "images/snowman-2.jpg",
       faces: [
         { x: 590, y: 520, rx: 92, ry: 82, camera: "center", tint: "rgba(255,255,255,0.08)" },
       ],
     },
     {
-      name: "Top hat snowman",
+      name: "Frosty with a top hat",
       image: "images/snowman-tophat.jpg",
       faces: [{ x: 552, y: 288, rx: 100, ry: 82, camera: "center", tint: "rgba(255,255,255,0.08)" }],
     },
     {
-      name: "Bench snowman",
+      name: "Frosty on a bench",
       image: "images/snowman-bench.jpg",
       faces: [{ x: 372, y: 292, rx: 70, ry: 70, camera: "center", tint: "rgba(220,235,255,0.1)" }],
     },
     {
-      name: "Pine-hair snowman",
+      name: "Frosty with pine sprigs",
       image: "images/snowman-pine.jpg",
       faces: [{ x: 366, y: 218, rx: 66, ry: 60, camera: "center", tint: "rgba(255,255,255,0.08)" }],
     },

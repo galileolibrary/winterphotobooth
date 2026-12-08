@@ -227,6 +227,12 @@
   });
   setInterval(setHint, 250);
 
+  $("landing").addEventListener("click", () => {
+    $("landing").hidden = true;
+    $("app").hidden = false;
+    window.scrollTo({ top: 0 });
+  });
+
   $("startBtn").addEventListener("click", startCamera);
   $("snapBtn").addEventListener("click", snap);
   $("retakeBtn").addEventListener("click", retake);
