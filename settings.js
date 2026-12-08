@@ -115,6 +115,11 @@ const SETTINGS = {
       faces: [{ x: 276, y: 303, rx: 78, ry: 70, camera: "center", tint: "rgba(214,150,90,0.12)" }],
     },
     {
+      name: "Gingerbread cookie",
+      image: "images/gingerbread-cookie.jpg",
+      faces: [{ x: 236, y: 248, rx: 70, ry: 68, camera: "center", tint: "rgba(200,130,60,0.15)" }],
+    },
+    {
       name: "Gingerbread",
       image: "images/gingerbread.jpg",
       faces: [{ x: 500, y: 390, rx: 112, ry: 125, camera: "center", tint: "rgba(184,108,52,0.12)" }],
