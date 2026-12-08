@@ -42,14 +42,6 @@ const SETTINGS = {
   // ----------------------------------------------------------
   scenes: [
     {
-      name: "Mittens (2 people)",
-      image: "images/mittens.jpg",
-      faces: [
-        { x: 208, y: 247, rx: 66, ry: 88, camera: "left" },
-        { x: 366, y: 257, rx: 66, ry: 88, camera: "right" },
-      ],
-    },
-    {
       name: "Snow lady",
       image: "images/snowman-1.jpg",
       faces: [
@@ -79,6 +71,16 @@ const SETTINGS = {
       faces: [{ x: 366, y: 218, rx: 66, ry: 60, camera: "center", tint: "rgba(255,255,255,0.08)" }],
     },
     {
+      name: "Polar bear",
+      image: "images/polar-bear.jpg",
+      faces: [{ x: 795, y: 470, rx: 235, ry: 275, camera: "center" }],
+    },
+    {
+      name: "Snow globe",
+      image: "images/snow-globe.jpg",
+      faces: [{ x: 415, y: 383, rx: 80, ry: 95, camera: "center", tint: "rgba(255,170,90,0.18)" }],
+    },
+    {
       name: "Sledding couple (2 people)",
       image: "images/sled.jpg",
       faces: [
@@ -95,26 +97,6 @@ const SETTINGS = {
       ],
     },
     {
-      name: "Polar bear",
-      image: "images/polar-bear.jpg",
-      faces: [{ x: 795, y: 470, rx: 235, ry: 275, camera: "center" }],
-    },
-    {
-      name: "Snow globe",
-      image: "images/snow-globe.jpg",
-      faces: [{ x: 415, y: 383, rx: 80, ry: 95, camera: "center", tint: "rgba(255,170,90,0.18)" }],
-    },
-    {
-      name: "Snowplow",
-      image: "images/snowplow.jpg",
-      faces: [{ x: 572, y: 212, rx: 72, ry: 82, camera: "center" }],
-    },
-    {
-      name: "Snowy cabin",
-      image: "images/cabin.jpg",
-      faces: [{ x: 450, y: 248, rx: 62, ry: 78, camera: "center" }],
-    },
-    {
       name: "Ice skater",
       image: "images/skater-woman.jpg",
       faces: [{ x: 418, y: 263, rx: 60, ry: 78, camera: "center" }],
@@ -125,6 +107,16 @@ const SETTINGS = {
       faces: [{ x: 194, y: 146, rx: 58, ry: 72, camera: "center" }],
     },
     {
+      name: "Snowy cabin",
+      image: "images/cabin.jpg",
+      faces: [{ x: 450, y: 248, rx: 62, ry: 78, camera: "center" }],
+    },
+    {
+      name: "Snowplow",
+      image: "images/snowplow.jpg",
+      faces: [{ x: 572, y: 212, rx: 72, ry: 82, camera: "center" }],
+    },
+    {
       name: "Gingerbread chef",
       image: "images/gingerbread-plush.jpg",
       faces: [{ x: 276, y: 303, rx: 78, ry: 70, camera: "center", tint: "rgba(214,150,90,0.12)" }],
@@ -133,6 +125,14 @@ const SETTINGS = {
       name: "Gingerbread cookie",
       image: "images/gingerbread-cookie.jpg",
       faces: [{ x: 236, y: 248, rx: 70, ry: 68, camera: "center", tint: "rgba(200,130,60,0.15)" }],
+    },
+    {
+      name: "Mittens (2 people)",
+      image: "images/mittens.jpg",
+      faces: [
+        { x: 208, y: 247, rx: 66, ry: 88, camera: "left" },
+        { x: 366, y: 257, rx: 66, ry: 88, camera: "right" },
+      ],
     },
   ],
 };

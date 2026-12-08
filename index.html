@@ -13,9 +13,14 @@
     <h1 id="title"></h1>
     <p id="tagline" class="tagline"></p>
 
-    <div id="scenes" class="scenes" role="tablist" aria-label="Choose a scene"></div>
+    <section id="picker">
+      <h2 class="step">Step 1: Tap a picture to choose your scene</h2>
+      <div id="scenes" class="scenes" aria-label="Choose a scene"></div>
+    </section>
 
-    <div id="booth" class="booth">
+    <div id="booth" class="booth" hidden>
+      <button id="backBtn" class="secondary back" type="button">← Choose a different scene</button>
+      <h2 class="step">Step 2: Turn on the camera and line up your face</h2>
       <div class="stage">
         <canvas id="canvas"></canvas>
         <div id="countdown" class="countdown" hidden></div>

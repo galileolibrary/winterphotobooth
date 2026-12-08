@@ -60,3 +60,6 @@ button:focus-visible, .button:focus-visible { outline: 3px solid #f6ad55; outlin
 .tip { font-size: .9rem; color: #456; }
 .offscreen { position: absolute; left: -9999px; width: 200px; }
 [hidden] { display: none !important; }
+.step { font-size: 1.15rem; margin: 6px 0 12px; color: var(--banner); }
+.back { margin: 0 0 10px; font-weight: 700; }
+#canvas { max-height: 55vh; }

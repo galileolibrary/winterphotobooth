@@ -26,7 +26,6 @@
   S.scenes.forEach((sc, i) => {
     const b = document.createElement("button");
     b.type = "button";
-    b.setAttribute("role", "tab");
     b.innerHTML = `<img src="${sc.image}" alt=""><span></span>`;
     b.querySelector("span").textContent = sc.name;
     b.addEventListener("click", () => pickScene(i));
@@ -35,7 +34,9 @@
 
   function pickScene(i) {
     scene = S.scenes[i];
-    [...$("scenes").children].forEach((b, j) => b.setAttribute("aria-selected", j === i));
+    $("picker").hidden = true;
+    $("booth").hidden = false;
+    window.scrollTo({ top: 0 });
     bg = new Image();
     bg.onload = () => { canvas.width = bg.naturalWidth; canvas.height = bg.naturalHeight; };
     bg.src = scene.image;
@@ -43,6 +44,7 @@
   }
 
   function updateGuide() {
+    if (!scene) return;
     const multi = scene.faces.some((f) => f.camera === "left" || f.camera === "right");
     $("guide").classList.toggle("offscreen", !(multi && stream));
   }
@@ -109,7 +111,7 @@
   }
 
   function draw() {
-    if (bg.complete && bg.naturalWidth && canvas.width === bg.naturalWidth) {
+    if (scene && bg.complete && bg.naturalWidth && canvas.width === bg.naturalWidth) {
       ctx.drawImage(bg, 0, 0);
       const live = stream && video.readyState >= 2 && video.videoWidth;
       scene.faces.forEach((f) => (live ? drawFace(f) : drawPlaceholder(f, scene.faces.length)));
@@ -201,7 +203,6 @@
       : "Tap Save to download your photo.";
 
     $("booth").hidden = true;
-    $("scenes").hidden = true;
     $("result").hidden = false;
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -212,7 +213,6 @@
     $("photo").removeAttribute("src");
     $("result").hidden = true;
     $("booth").hidden = false;
-    $("scenes").hidden = false;
     startCamera();
   }
 
@@ -220,6 +220,15 @@
   $("snapBtn").addEventListener("click", snap);
   $("retakeBtn").addEventListener("click", retake);
 
-  pickScene(0);
+  $("backBtn").addEventListener("click", () => {
+    stopCamera();
+    $("startBtn").hidden = false;
+    $("snapBtn").hidden = true;
+    $("zoomWrap").hidden = true;
+    $("booth").hidden = true;
+    $("picker").hidden = false;
+    scene = null;
+    window.scrollTo({ top: 0 });
+  });
   requestAnimationFrame(draw);
 })();
