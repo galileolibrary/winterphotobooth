@@ -110,6 +110,11 @@ const SETTINGS = {
       faces: [{ x: 194, y: 146, rx: 58, ry: 72, camera: "center" }],
     },
     {
+      name: "Gingerbread chef",
+      image: "images/gingerbread-plush.jpg",
+      faces: [{ x: 276, y: 303, rx: 78, ry: 70, camera: "center", tint: "rgba(214,150,90,0.12)" }],
+    },
+    {
       name: "Gingerbread",
       image: "images/gingerbread.jpg",
       faces: [{ x: 500, y: 390, rx: 112, ry: 125, camera: "center", tint: "rgba(184,108,52,0.12)" }],

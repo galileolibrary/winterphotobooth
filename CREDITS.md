@@ -11,6 +11,7 @@ Photos below are from Unsplash (Unsplash License, https://unsplash.com/license) 
 | Snowplow | https://unsplash.com/photos/orange-front-load-tractor-FIu1RrkN6uI | @arunkuchibhotla |
 | Snowy cabin | https://unsplash.com/photos/snow-covered-wooden-house-during-daytime-dqE4raxMqlo | @grakozy |
 | Ice skater | https://unsplash.com/photos/a-young-female-figure-skater-performs-on-ice-YFWqyOENE2o | @desiraygreen |
+| Gingerbread chef | Pexels photo picked by you (images/gingerbread-plush.jpg) | Pexels |
 | Ice skater 2 | https://unsplash.com/photos/man-in-black-jacket-ice-skating-_ua-cQ1UeS8 | @marcospradobr |
 
 The four snowflake pictures and the two gingerbread pictures were drawn for this site (original artwork).
