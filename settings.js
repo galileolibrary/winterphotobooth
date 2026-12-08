@@ -64,6 +64,21 @@ const SETTINGS = {
       ],
     },
     {
+      name: "Top hat snowman",
+      image: "images/snowman-tophat.jpg",
+      faces: [{ x: 552, y: 288, rx: 100, ry: 82, camera: "center", tint: "rgba(255,255,255,0.08)" }],
+    },
+    {
+      name: "Bench snowman",
+      image: "images/snowman-bench.jpg",
+      faces: [{ x: 372, y: 292, rx: 70, ry: 70, camera: "center", tint: "rgba(220,235,255,0.1)" }],
+    },
+    {
+      name: "Pine-hair snowman",
+      image: "images/snowman-pine.jpg",
+      faces: [{ x: 366, y: 218, rx: 66, ry: 60, camera: "center", tint: "rgba(255,255,255,0.08)" }],
+    },
+    {
       name: "Sledding couple (2 people)",
       image: "images/sled.jpg",
       faces: [
@@ -119,9 +134,5 @@ const SETTINGS = {
       image: "images/gingerbread-cookie.jpg",
       faces: [{ x: 236, y: 248, rx: 70, ry: 68, camera: "center", tint: "rgba(200,130,60,0.15)" }],
     },
-    { name: "Star snowflake", image: "images/snowflake-stellar.jpg", faces: [{ x: 600, y: 600, rx: 135, ry: 160, camera: "center", tint: "rgba(200,230,255,0.15)" }] },
-    { name: "Plate snowflake", image: "images/snowflake-sectored.jpg", faces: [{ x: 600, y: 600, rx: 135, ry: 160, camera: "center", tint: "rgba(200,230,255,0.15)" }] },
-    { name: "Fern snowflake", image: "images/snowflake-fern.jpg", faces: [{ x: 600, y: 600, rx: 135, ry: 160, camera: "center", tint: "rgba(200,230,255,0.15)" }] },
-    { name: "Hexagon snowflake", image: "images/snowflake-plate.jpg", faces: [{ x: 600, y: 600, rx: 150, ry: 175, camera: "center", tint: "rgba(200,230,255,0.15)" }] },
   ],
 };
