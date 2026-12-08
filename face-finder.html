@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face finder</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 16px; text-align: center; background: #eaf4fb; }
+  canvas { max-width: 100%; max-height: 75vh; cursor: crosshair; touch-action: none; box-shadow: 0 2px 10px #0003; }
+  pre { text-align: left; background: #fff; padding: 12px; border-radius: 8px; white-space: pre-wrap; }
+  button, select { font: inherit; padding: 8px 14px; }
+</style>
+</head>
+<body>
+<h1>Face finder</h1>
+<p>Pick a scene (or load your own picture), then drag a box over each spot where a face should go.
+For a two-person scene, drag the left face first, then the right one. Copy the lines into <code>settings.js</code>.</p>
+<p>
+  <select id="pick"></select>
+  <input type="file" id="file" accept="image/*">
+  <button id="clear">Clear boxes</button>
+</p>
+<canvas id="c"></canvas>
+<pre id="out">Drag over the picture…</pre>
+<button id="copy">Copy</button>
+<script src="settings.js"></script>
+<script>
+const c = document.getElementById("c"), x = c.getContext("2d");
+let img = new Image(), boxes = [], drag = null;
+SETTINGS.scenes.forEach((s, i) => document.getElementById("pick").add(new Option(s.name, s.image)));
+function load(src) { img = new Image(); img.onload = () => { c.width = img.naturalWidth; c.height = img.naturalHeight; boxes = []; render(); }; img.src = src; }
+document.getElementById("pick").onchange = (e) => load(e.target.value);
+document.getElementById("file").onchange = (e) => e.target.files[0] && load(URL.createObjectURL(e.target.files[0]));
+document.getElementById("clear").onclick = () => { boxes = []; render(); };
+function pos(e) { const r = c.getBoundingClientRect(); return { x: (e.clientX - r.left) * c.width / r.width, y: (e.clientY - r.top) * c.height / r.height }; }
+c.onpointerdown = (e) => { c.setPointerCapture(e.pointerId); const p = pos(e); drag = { x0: p.x, y0: p.y, x1: p.x, y1: p.y }; };
+c.onpointermove = (e) => { if (!drag) return; const p = pos(e); drag.x1 = p.x; drag.y1 = p.y; render(); };
+c.onpointerup = () => { if (drag && Math.abs(drag.x1 - drag.x0) > 5) boxes.push(drag); drag = null; render(); };
+function toFace(b) { return { x: Math.round((b.x0 + b.x1) / 2), y: Math.round((b.y0 + b.y1) / 2), rx: Math.round(Math.abs(b.x1 - b.x0) / 2), ry: Math.round(Math.abs(b.y1 - b.y0) / 2) }; }
+function render() {
+  x.drawImage(img, 0, 0);
+  [...boxes, ...(drag ? [drag] : [])].forEach((b) => { const f = toFace(b); x.lineWidth = Math.max(2, c.width / 300); x.strokeStyle = "#e00"; x.beginPath(); x.ellipse(f.x, f.y, f.rx || 1, f.ry || 1, 0, 0, 7); x.stroke(); });
+  const cams = boxes.length === 1 ? ["center"] : boxes.length === 2 ? ["left", "right"] : boxes.map(() => "center");
+  document.getElementById("out").textContent = boxes.length
+    ? "faces: [\n" + boxes.map((b, i) => { const f = toFace(b); return `  { x: ${f.x}, y: ${f.y}, rx: ${f.rx}, ry: ${f.ry}, camera: "${cams[i]}" },`; }).join("\n") + "\n],"
+    : "Drag over the picture…";
+}
+document.getElementById("copy").onclick = () => navigator.clipboard.writeText(document.getElementById("out").textContent);
+load(SETTINGS.scenes[0].image);
+</script>
+</body>
+</html>
