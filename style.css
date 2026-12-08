@@ -63,3 +63,12 @@ button:focus-visible, .button:focus-visible { outline: 3px solid #f6ad55; outlin
 .step { font-size: 1.15rem; margin: 6px 0 12px; color: var(--banner); }
 .back { margin: 0 0 10px; font-weight: 700; }
 #canvas { max-height: 55vh; }
+#canvas { cursor: pointer; }
+.tap-hint {
+  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
+  background: rgba(29,59,92,.88); color: #fff; font-weight: 700; font-size: 1rem;
+  padding: 8px 14px; border-radius: 999px; pointer-events: none; max-width: 92%; width: max-content; text-align: center;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse { 50% { transform: translateX(-50%) scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { .tap-hint { animation: none; } }

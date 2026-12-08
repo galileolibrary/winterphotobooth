@@ -216,6 +216,17 @@
     startCamera();
   }
 
+  function setHint() {
+    const hint = $("tapHint");
+    hint.hidden = snapping;
+    hint.textContent = stream ? "👆 Tap the picture to take your photo" : "👆 Tap the picture to turn on the camera";
+  }
+  $("canvas").addEventListener("click", () => {
+    if (snapping) return;
+    if (stream) snap(); else startCamera();
+  });
+  setInterval(setHint, 250);
+
   $("startBtn").addEventListener("click", startCamera);
   $("snapBtn").addEventListener("click", snap);
   $("retakeBtn").addEventListener("click", retake);
